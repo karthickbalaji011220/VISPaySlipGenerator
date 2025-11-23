@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Payslip Preview</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="payslip-preview-page">
+    <header>
+        <div class="header-left">
+            <h1 class="company-name">VETRI IT SYSTEMS</h1>
+            <p class="subtitle">-Employee Payslip-</p>
+        </div>
+        <div class="header-right">
+            <button class="action-btn generate-btn">Generate Payslip</button>
+            <button class="action-btn logout-btn">Logout</button>
+        </div>
+    </header>
+
+    <main>
+        <h2 class="page-title">EMPLOYEE PAYSLIP</h2>
+        
+        <div class="payslip-actions">
+            <button class="action-btn print-btn"><i class="fas fa-print"></i> Print</button>
+            <button class="action-btn download-btn"><i class="fas fa-download"></i> Download</button>
+        </div>
+
+        <div class="payslip-container preview-mode" id="payslipContent">
+            <div class="header-section">
+                <div class="company-address">
+                    <img src="images/VIS LOGO.png" alt="Vetri Logo" class="logo-small">
+                    <h3>VETRI IT SYSTEMS PVT LTD.,</h3>
+                    <p>Shanthi complex, Second floor,</p>
+                    <p>Surandal, Tenkasi - 627 859</p>
+                    <p>India</p>
+                </div>
+                <div class="payslip-month">
+                    <p>Payslip for the Month</p>
+                    <h2 id="previewPayslipMonth">OCTOBER 2025</h2>
+                </div>
+            </div>
+
+            <section class="summary-section">
+                <h4 class="section-title">Employee Statement</h4>
+                <div class="summary-grid preview-grid">
+                    <div class="input-row">
+                        <label>Employee Name</label>
+                        <span id="previewEmployeeName">Yedidiyah Cherub</span>
+                    </div>
+                    <div class="input-row">
+                        <label>Employee ID</label>
+                        <span id="previewEmployeeID">1122334455</span>
+                    </div>
+                    <div class="input-row">
+                        <label>Pay Period</label>
+                        <span id="previewPayPeriod">Sep 1, 2025 - Sep 30, 2025</span>
+                    </div>
+                    <div class="input-row">
+                        <label>Paid Days</label>
+                        <span id="previewPaidDays">26</span>
+                    </div>
+                    <div class="input-row">
+                        <label>Loss of Pay Days</label>
+                        <span id="previewLopDays">0</span>
+                    </div>
+                    <div class="input-row">
+                        <label>Payment Date</label>
+                        <span id="previewPaymentDate">Oct 15, 2025</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="income-details-section">
+                <h4 class="section-title">Earnings</h4>
+                <div class="income-deduction-grid">
+                    <div class="column earnings-column">
+                        <div class="column-header">
+                            <p>Earnings</p>
+                            <p>Amount</p>
+                        </div>
+                        <div class="row-display">
+                            <p>Basic</p>
+                            <p id="previewBasicEarning">₹ 15,000</p>
+                        </div>
+                        <div class="row-display">
+                            <p>Incentive</p>
+                            <p id="previewIncentiveEarning">₹ 1,000</p>
+                        </div>
+                        <div class="total-row total-earnings">
+                            <p>Gross Earnings</p>
+                            <p id="previewGrossEarnings">₹ 16,000</p>
+                        </div>
+                    </div>
+
+                    <div class="column deduction-column">
+                        <div class="column-header">
+                            <p>Deduction</p>
+                            <p>Amount</p>
+                        </div>
+                        <div class="row-display">
+                            <p>Income Tax</p>
+                            <p id="previewIncomeTaxDeduction">₹ 500</p>
+                        </div>
+                        <div class="total-row total-deductions">
+                            <p>Total Deduction</p>
+                            <p id="previewTotalDeduction">₹ 500</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="net-payable-section">
+                <div class="net-payable-box">
+                    <p>TOTAL NET PAYABLE</p>
+                    <p class="calculation-hint">Gross Earnings - Total Deduction</p>
+                    <p class="net-amount" id="previewNetPayable">₹ 15,500</p>
+                </div>
+            </section>
+
+            <p class="amount-in-words">Amount in words : <span id="previewAmountInWords">Indian Rupee Fifteen thousand Five Hundred Only</span></p>
+
+            <div class="acknowledgement">
+                <p class="ack-title">ACKNOWLEDGED BY</p>
+                <div class="signatures">
+                    <div class="signature-block">
+                        <p class="signature-name" id="previewAckEmployeeName">Yedidiyah Cherub</p>
+                        <p class="signature-title">Employee, VETRI IT SYSTEMS PVT LTD.</p>
+                    </div>
+                    <div class="signature-block">
+                        <p class="signature-name" id="previewAckAuthName">AUTHORISED NAME</p>
+                        <p class="signature-title">Managing Director, VETRI IT SYSTEMS PVT LTD.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</body>
+</html>

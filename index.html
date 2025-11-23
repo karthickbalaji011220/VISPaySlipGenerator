@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vetri IT Systems - Employee Payslip Login</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="left-panel">
+            <div class="logo-section">
+                <img src="images/VIS LOGO.png" alt="Vetri IT Systems Logo" class="logo">
+                <div class="company-info">
+                    <h1>VETRI IT SYSTEMS</h1>
+                    <p>-Employee Payslip-</p>
+                </div>
+            </div>
+            <div class="illustration-container">
+                <img class="illustration" src="images/login illustration.png" alt="Payslip Illustration">
+            </div>
+        </div>
+        <div class="right-panel">
+            <h2 class="welcome-text">Hello, Welcome Back!</h2>
+            <p class="login-text">Login to continue</p>
+
+            <form id="loginForm">
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="username" placeholder="Username/Email" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="password" placeholder="Password" required>
+                </div>
+                <div class="options-group">
+                    <label class="remember-me">
+                        <input type="checkbox"> Remember me
+                    </label>
+                    <a href="editor.html" class="forgot-password">Forgot Password?</a>
+                </div>
+                <button type="submit" class="login-button">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

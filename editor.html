@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Payslip Editor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body class="payslip-editor-page">
+    <header>
+        <div class="header-left">
+            <h1 class="company-name">VETRI IT SYSTEMS</h1>
+            <p class="subtitle">-Employee Payslip-</p>
+        </div>
+        <div class="header-right">
+            <button class="action-btn generate-btn">Generate Payslip</button>
+            <button class="action-btn logout-btn">Logout</button>
+        </div>
+    </header>
+
+    <main>
+        <h2 class="page-title">EMPLOYEE PAYSLIP GENERATOR</h2>
+        
+        <div class="payslip-container">
+            <div class="header-section">
+                <div class="company-address">
+                    <img src="images/VIS LOGO.png" alt="Vetri Logo" class="logo-small">
+                    <h3>VETRI IT SYSTEMS PVT LTD.,</h3>
+                    <p>Shanthi complex, Second floor,</p>
+                    <p>Surandal, Tenkasi - 627 859</p>
+                    <p>India</p>
+                </div>
+                <div class="payslip-month">
+                    <p>Payslip for the Month</p>
+                    <h2 id="payslipMonthDisplay">OCTOBER 2025</h2>
+                </div>
+            </div>
+
+            <section class="summary-section">
+                <h4 class="section-title">Employee Pay Summary<span>*</span></h4>
+                <div class="summary-grid">
+                    <div class="input-row">
+                        <label>Employee Name :</label>
+                        <input type="text" value="Yedidiyah Cherub">
+                        <label>Paid Days :</label>
+                        <input type="number" value="26" id="paidDays">
+                    </div>
+                    <div class="input-row">
+                        <label>Employee ID :</label>
+                        <input type="text" value="1122334455">
+                        <label>Loss of Pay Days :</label>
+                        <input type="number" value="0" id="lopDays">
+                    </div>
+                    <div class="input-row">
+                        <label>Pay Period :</label>
+                        <input type="text" value="Sep 1, 2025 - Sep 30, 2025">
+                        <label>Payment Date :</label>
+                        <input type="date" value="2025-10-15">
+                    </div>
+                </div>
+            </section>
+
+            <section class="income-details-section">
+                <h4 class="section-title">Income Details<span>*</span></h4>
+                <div class="income-deduction-grid">
+                    <div class="column earnings-column">
+                        <div class="column-header">
+                            <p>Earnings</p>
+                            <p>Amount</p>
+                        </div>
+                        <div class="row-input">
+                            <label>Basic</label>
+                            <input type="number" class="earning-item" id="basicEarning" value="15000">
+                        </div>
+                        <div class="row-input">
+                            <label>Incentive</label>
+                            <input type="number" class="earning-item" id="incentiveEarning" value="1000">
+                        </div>
+                        
+                        <div class="total-row total-earnings">
+                            <p>Gross Earnings</p>
+                            <p id="grossEarningsDisplay">₹ 16,000</p>
+                        </div>
+                    </div>
+
+                    <div class="column deduction-column">
+                        <div class="column-header">
+                            <p>Deduction</p>
+                            <p>Amount</p>
+                        </div>
+                        <div class="row-input">
+                            <label>Income Tax</label>
+                            <input type="number" class="deduction-item" id="incomeTaxDeduction" value="500">
+                        </div>
+                        
+                        <div class="total-row total-deductions">
+                            <p>Total Deduction</p>
+                            <p id="totalDeductionDisplay">₹ 500</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="net-payable-section">
+                <div class="net-payable-box">
+                    <p>TOTAL NET PAYABLE</p>
+                    <p class="calculation-hint">Gross Earnings - Total Deduction</p>
+                    <p class="net-amount" id="netPayableDisplay">₹ 15,500</p>
+                </div>
+            </section>
+
+            <p class="amount-in-words">Amount in words : <span id="amountInWordsText">Indian Rupee Fifteen thousand Five Hundred Only</span></p>
+
+            <button class="action-btn generate-payslip-footer">Generate Payslip</button>
+        </div>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
